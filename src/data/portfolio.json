@@ -1,0 +1,121 @@
+{
+  "personal": {
+    "name": "Rajeev Ranjan",
+    "title": "Software Development Engineer",
+    "tagline": "Proficient in scalable backend systems, API development, and complex system integrations, supported by strong DSA, problem-solving, and full-stack engineering skills",
+    "email": "rajeevranjanpusa2003@gmail.com",
+    "phone": "+91-9102389005",
+    "location": "Ranchi, Jharkhand, India",
+    "linkedin": "https://www.linkedin.com/in/rajeev-ranjan-b7b79124a/",
+    "github": "https://github.com/raj-83",
+    "leetcode": "https://leetcode.com/u/Ranjan_22/"
+  },
+  "education": [
+    {
+      "institution": "Indian Institute of Information Technology, Ranchi",
+      "degree": "B.Tech in Computer Science and Engineering",
+      "cgpa": "8.69",
+      "duration": "November 2022 – Present",
+      "location": "Ranchi, Jharkhand"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Futwork",
+      "role": "SDE Intern — Backend Developer",
+      "duration": "September 2025 - Present",
+      "location": "Remote",
+      "achievements": [
+        "Architected and shipped 3 production-grade RESTful APIs (Call Script, Transcript, Analysis) to process and classify 10,000+ AI-user call workflows using Gemini AI, enabling stage detection across 5 call phases and delivering 15% faster processing speed with 92%+ end-to-end sequence validation accuracy",
+        "Built a high-precision, regex-driven PII Masking Engine that automatically redacts 8+ sensitive data categories, exposed as standalone RESTful APIs, improving the data-security score by 7 points and reducing manual review workload by 70%"
+      ]
+    },
+    {
+      "company": "Arthtattva",
+      "role": "Software Developer Intern — Full-Stack Developer",
+      "duration": "April 2025 - July 2025",
+      "location": "Remote",
+      "achievements": [
+        "Integrated Zoho Tally APIs for multi-directional sync settings, enabling seamless data exchange across modules and implementing automated invoice logic tailored to tax modes and inventory preferences for smoother financial workflows",
+        "Designed and shipped 40+ responsive UI components and full pages using React and Tailwind CSS, significantly enhancing user interaction quality and lowering the platform bounce rate from 58% to 43% within 3 months"
+      ]
+    },
+    {
+      "company": "Clone Futura",
+      "role": "AI Agent Intern — Full-Stack Developer",
+      "duration": "Jan 2025 - April 2025",
+      "location": "Remote",
+      "achievements": [
+        "Crafted and optimized a multi-AI taskbot using LangChain, LangGraph, and Streamlit that handled 200+ project estimations, slashing turnaround time from 3 hours to 20 minutes and increasing accuracy by 25%",
+        "Streamlined the end-to-end handling of 100+ Amazon invoices, extracting payment details and triggering an email workflow to the accounts team, reducing manual intervention and ensuring error-free financial processing"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Smart Spender",
+      "description": "Engineered an AI-driven personal finance platform that empowers users to manage and evaluate spending across 3+ customizable accounts including travel, college, and personal budgets",
+      "technologies": ["Next.js", "Tailwind CSS", "PostgreSQL", "Clerk", "Gemini API", "Inngest", "Prisma", "NeonDB"],
+      "highlights": [
+        "Integrated Gemini API–powered receipt intelligence to generate monthly financial summaries with actionable insights, resulting in a 60% improvement in user budget awareness",
+        "Developed fully responsive, mobile-first analytical dashboards featuring charts, dark mode, Clerk-based Google Login, and automated 80%+ budget-threshold alerts using Resend"
+      ],
+      "github": "https://github.com/rajeev-ranjan/smart-spender",
+      "live": "https://smart-spender.vercel.app"
+    },
+    {
+      "name": "Bootcamp OLL Platform",
+      "description": "Developed a scalable learning ecosystem for 100+ users across Admin, Mentor, and Student roles, enabling structured task assignment, live interactive sessions, and product-based learning workflows",
+      "technologies": ["React.js", "MongoDB", "Node.js", "Express.js", "Cloudinary"],
+      "highlights": [
+        "Introduced a nationwide leaderboard with gamified progression, significantly elevating student motivation and driving higher engagement across the platform",
+        "Deployed the system on Vercel/Render with Cloudinary integration, handling 500+ media uploads while sustaining 99.9% uptime through UptimeRobot monitoring"
+      ],
+      "github": "https://github.com/rajeev-ranjan/bootcamp-oll",
+      "live": "https://bootcamp-oll.vercel.app"
+    }
+  ],
+  "skills": {
+    "Languages": ["C/C++", "HTML5", "CSS3", "JavaScript", "TypeScript", "Python"],
+    "Frameworks & Libraries": ["React.js", "Node.js", "Express.js", "Next.js", "Web Sockets", "Mongoose", "Prisma", "Socket.IO"],
+    "Databases": ["MySQL", "MongoDB", "PostgreSQL", "NeonDB"],
+    "Developer Tools": ["GitHub", "Google Cloud Platform", "RabbitMQ", "Docker", "Redis"],
+    "Core Concepts": ["DSA", "OOP", "RESTful APIs", "Microservices", "OS", "DBMS", "Computer Networks"]
+  },
+  "codingProfiles": [
+    {
+      "platform": "LeetCode",
+      "rating": "1867",
+      "problemsSolved": "1400+",
+      "url": "https://leetcode.com/u/Ranjan_22/",
+      "badge": "Knight"
+    },
+    {
+      "platform": "CodeChef",
+      "rating": "1800+",
+      "problemsSolved": "300+",
+      "url": "https://www.codechef.com/users/rajeev_ranjan",
+      "badge": "4 Star"
+    },
+    {
+      "platform": "Codeforces",
+      "rating": "1600+",
+      "problemsSolved": "500+",
+      "url": "https://codeforces.com/profile/rajeev22",
+      "badge": "Specialist"
+    },
+    {
+      "platform": "GitHub",
+      "repositories": "50+",
+      "contributions": "500+",
+      "url": "https://github.com/raj-83",
+      "badge": "Active Contributor"
+    }
+  ],
+  "achievements": [
+    "Solved 1400+ Data Structures & Algorithms problems across multiple competitive coding platforms, achieving a LeetCode rating of 1867",
+    "Ranked in the top 15% globally on LeetCode, demonstrating consistent problem-solving excellence",
+    "Active open-source contributor with contributions to multiple projects",
+    "Built and deployed production-ready full-stack applications used by 100+ users"
+  ]
+}
